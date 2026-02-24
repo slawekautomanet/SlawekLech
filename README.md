@@ -7,8 +7,12 @@ Based in **Rzeszów, Poland**, I focus on building scalable applications and man
 ---
 
 ### 🚀 Projects
-* **[automa.net](https://automa.net)** – *(Briefly describe the project here, e.g., B2B platform for industrial automation)*
-* **[automasnap.com](https://automasnap.com)** – *(Briefly describe the project here, e.g., Automated screenshot & monitoring tool)*
+
+**[automa.net](https://automa.net)**
+A global B2B platform dedicated to the industrial automation industry, connecting distributors, integrators, and manufacturers worldwide.
+
+**[automasnap.com](https://automasnap.com)**
+A comprehensive AI application that streamlines the inventory process, from taking product photos to creating finished listings for marketplaces like eBay, Amazon, and Allegro, or integrating directly with ERP systems.
 
 ---
 
